@@ -4,7 +4,8 @@
 Entry for make.fun's "One Pack, One Seriously Upgraded Bowl" bounty:
 a complete recipe for a single pack of instant noodles, with exact
 amounts for the broth boost, protein, vegetables, egg and toppings,
-timed cooking steps, two variations and three tips.
+timed cooking steps, two variations and three tips — written so a
+beginner can cook it from the page alone.
 """
 
 import os
